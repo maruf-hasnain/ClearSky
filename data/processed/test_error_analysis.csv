@@ -3,47 +3,47 @@ date,pm2_5_mean,tmr_rain_sum,tmr_wind_speed_10m_mean,target,actual,predicted,con
 2026-04-14,32.829166666666666,1.3,14.691666666666668,Unhealthy for Sensitive Groups,Unhealthy for Sensitive Groups,Good/Moderate,0.878
 2025-10-12,11.825000000000001,0.2,8.183333333333334,Unhealthy for Sensitive Groups,Unhealthy for Sensitive Groups,Good/Moderate,0.828
 2025-11-08,18.837500000000002,0.0,11.9625,Unhealthy for Sensitive Groups,Unhealthy for Sensitive Groups,Good/Moderate,0.787
-2026-01-30,71.4375,0.0,10.791666666666666,Unhealthy for Sensitive Groups,Unhealthy for Sensitive Groups,Unhealthy,0.77
-2026-01-07,70.82083333333334,0.0,10.858333333333334,Unhealthy for Sensitive Groups,Unhealthy for Sensitive Groups,Unhealthy,0.759
-2026-01-27,71.03333333333333,0.0,7.716666666666666,Unhealthy for Sensitive Groups,Unhealthy for Sensitive Groups,Unhealthy,0.754
-2025-12-29,69.43333333333334,0.0,11.620833333333332,Unhealthy for Sensitive Groups,Unhealthy for Sensitive Groups,Unhealthy,0.753
+2026-01-30,71.4375,0.0,10.791666666666666,Unhealthy for Sensitive Groups,Unhealthy for Sensitive Groups,Unhealthy+,0.77
+2026-01-07,70.82083333333334,0.0,10.858333333333334,Unhealthy for Sensitive Groups,Unhealthy for Sensitive Groups,Unhealthy+,0.759
+2026-01-27,71.03333333333333,0.0,7.716666666666666,Unhealthy for Sensitive Groups,Unhealthy for Sensitive Groups,Unhealthy+,0.754
+2025-12-29,69.43333333333334,0.0,11.620833333333332,Unhealthy for Sensitive Groups,Unhealthy for Sensitive Groups,Unhealthy+,0.753
 2026-04-05,26.1875,0.0,7.016666666666667,Unhealthy for Sensitive Groups,Unhealthy for Sensitive Groups,Good/Moderate,0.746
-2026-03-03,44.76666666666667,0.0,8.108333333333333,Unhealthy,Unhealthy,Unhealthy for Sensitive Groups,0.734
+2026-03-03,44.76666666666667,0.0,8.108333333333333,Unhealthy+,Unhealthy+,Unhealthy for Sensitive Groups,0.734
 2026-05-09,34.40416666666666,0.6000000000000001,9.420833333333333,Unhealthy for Sensitive Groups,Unhealthy for Sensitive Groups,Good/Moderate,0.71
 2026-04-15,38.112500000000004,0.5,11.887500000000001,Unhealthy for Sensitive Groups,Unhealthy for Sensitive Groups,Good/Moderate,0.71
-2026-02-16,46.84166666666667,0.0,9.566666666666666,Unhealthy,Unhealthy,Unhealthy for Sensitive Groups,0.709
+2026-02-16,46.84166666666667,0.0,9.566666666666666,Unhealthy+,Unhealthy+,Unhealthy for Sensitive Groups,0.709
 2026-03-28,36.40833333333333,1.9000000000000001,11.491666666666667,Unhealthy for Sensitive Groups,Unhealthy for Sensitive Groups,Good/Moderate,0.708
 2025-12-15,20.974999999999998,0.0,7.1625000000000005,Unhealthy for Sensitive Groups,Unhealthy for Sensitive Groups,Good/Moderate,0.696
-2026-02-18,51.20416666666667,0.0,4.666666666666667,Unhealthy,Unhealthy,Unhealthy for Sensitive Groups,0.68
+2026-02-18,51.20416666666667,0.0,4.666666666666667,Unhealthy+,Unhealthy+,Unhealthy for Sensitive Groups,0.68
 2026-03-01,23.208333333333332,0.1,9.887500000000001,Unhealthy for Sensitive Groups,Unhealthy for Sensitive Groups,Good/Moderate,0.678
-2026-01-09,44.75,0.0,5.675,Unhealthy,Unhealthy,Unhealthy for Sensitive Groups,0.673
-2026-02-06,36.975,0.0,10.858333333333334,Unhealthy,Unhealthy,Unhealthy for Sensitive Groups,0.665
+2026-01-09,44.75,0.0,5.675,Unhealthy+,Unhealthy+,Unhealthy for Sensitive Groups,0.673
+2026-02-06,36.975,0.0,10.858333333333334,Unhealthy+,Unhealthy+,Unhealthy for Sensitive Groups,0.665
 2026-02-28,39.670833333333334,0.0,9.458333333333334,Good/Moderate,Good/Moderate,Unhealthy for Sensitive Groups,0.664
 2026-03-12,41.449999999999996,12.0,16.325,Unhealthy for Sensitive Groups,Unhealthy for Sensitive Groups,Good/Moderate,0.664
 2025-11-13,42.82083333333333,0.0,8.1625,Good/Moderate,Good/Moderate,Unhealthy for Sensitive Groups,0.661
-2026-02-02,64.54166666666667,0.0,7.9125000000000005,Unhealthy for Sensitive Groups,Unhealthy for Sensitive Groups,Unhealthy,0.634
+2026-02-02,64.54166666666667,0.0,7.9125000000000005,Unhealthy for Sensitive Groups,Unhealthy for Sensitive Groups,Unhealthy+,0.634
 2025-12-22,25.729166666666668,0.0,6.283333333333334,Unhealthy for Sensitive Groups,Unhealthy for Sensitive Groups,Good/Moderate,0.633
 2026-03-24,41.574999999999996,0.0,7.179166666666667,Good/Moderate,Good/Moderate,Unhealthy for Sensitive Groups,0.623
-2025-11-10,50.925000000000004,0.0,8.620833333333334,Unhealthy,Unhealthy,Unhealthy for Sensitive Groups,0.616
-2025-12-03,68.31666666666666,0.0,9.141666666666667,Unhealthy for Sensitive Groups,Unhealthy for Sensitive Groups,Unhealthy,0.614
-2026-03-04,75.14999999999999,0.0,6.604166666666667,Unhealthy for Sensitive Groups,Unhealthy for Sensitive Groups,Unhealthy,0.596
+2025-11-10,50.925000000000004,0.0,8.620833333333334,Unhealthy+,Unhealthy+,Unhealthy for Sensitive Groups,0.616
+2025-12-03,68.31666666666666,0.0,9.141666666666667,Unhealthy for Sensitive Groups,Unhealthy for Sensitive Groups,Unhealthy+,0.614
+2026-03-04,75.14999999999999,0.0,6.604166666666667,Unhealthy for Sensitive Groups,Unhealthy for Sensitive Groups,Unhealthy+,0.596
 2025-12-17,41.454166666666666,0.0,6.125,Good/Moderate,Good/Moderate,Unhealthy for Sensitive Groups,0.588
-2026-01-28,52.62083333333334,0.0,6.029166666666666,Unhealthy,Unhealthy,Unhealthy for Sensitive Groups,0.587
+2026-01-28,52.62083333333334,0.0,6.029166666666666,Unhealthy+,Unhealthy+,Unhealthy for Sensitive Groups,0.587
 2026-03-02,40.94166666666667,2.9,7.820833333333333,Unhealthy for Sensitive Groups,Unhealthy for Sensitive Groups,Good/Moderate,0.581
-2026-02-17,63.26666666666667,0.0,7.008333333333333,Unhealthy for Sensitive Groups,Unhealthy for Sensitive Groups,Unhealthy,0.575
-2026-02-26,64.54583333333333,0.0,8.529166666666667,Unhealthy for Sensitive Groups,Unhealthy for Sensitive Groups,Unhealthy,0.571
-2026-02-14,61.3125,0.0,8.654166666666667,Unhealthy for Sensitive Groups,Unhealthy for Sensitive Groups,Unhealthy,0.569
-2025-12-02,48.574999999999996,0.0,10.508333333333333,Unhealthy,Unhealthy,Unhealthy for Sensitive Groups,0.554
+2026-02-17,63.26666666666667,0.0,7.008333333333333,Unhealthy for Sensitive Groups,Unhealthy for Sensitive Groups,Unhealthy+,0.575
+2026-02-26,64.54583333333333,0.0,8.529166666666667,Unhealthy for Sensitive Groups,Unhealthy for Sensitive Groups,Unhealthy+,0.571
+2026-02-14,61.3125,0.0,8.654166666666667,Unhealthy for Sensitive Groups,Unhealthy for Sensitive Groups,Unhealthy+,0.569
+2025-12-02,48.574999999999996,0.0,10.508333333333333,Unhealthy+,Unhealthy+,Unhealthy for Sensitive Groups,0.554
 2025-12-08,37.454166666666666,0.0,6.491666666666667,Good/Moderate,Good/Moderate,Unhealthy for Sensitive Groups,0.547
 2025-12-13,32.675000000000004,0.0,6.141666666666667,Good/Moderate,Good/Moderate,Unhealthy for Sensitive Groups,0.535
 2025-11-23,42.82083333333333,0.0,11.358333333333334,Good/Moderate,Good/Moderate,Unhealthy for Sensitive Groups,0.529
 2025-10-13,36.59166666666667,0.0,7.866666666666667,Good/Moderate,Good/Moderate,Unhealthy for Sensitive Groups,0.523
-2026-02-19,59.42916666666667,0.0,5.7875000000000005,Unhealthy for Sensitive Groups,Unhealthy for Sensitive Groups,Unhealthy,0.516
+2026-02-19,59.42916666666667,0.0,5.7875000000000005,Unhealthy for Sensitive Groups,Unhealthy for Sensitive Groups,Unhealthy+,0.516
 2026-03-27,40.104166666666664,1.5,8.950000000000001,Unhealthy for Sensitive Groups,Unhealthy for Sensitive Groups,Good/Moderate,0.516
-2025-12-27,61.137499999999996,0.0,7.166666666666667,Unhealthy,Unhealthy,Unhealthy for Sensitive Groups,0.513
+2025-12-27,61.137499999999996,0.0,7.166666666666667,Unhealthy+,Unhealthy+,Unhealthy for Sensitive Groups,0.513
 2025-12-21,34.11666666666667,0.0,7.133333333333333,Good/Moderate,Good/Moderate,Unhealthy for Sensitive Groups,0.508
-2025-12-04,55.12083333333334,0.0,9.795833333333333,Good/Moderate,Good/Moderate,Unhealthy,0.498
-2026-02-20,54.9625,0.0,7.958333333333333,Unhealthy for Sensitive Groups,Unhealthy for Sensitive Groups,Unhealthy,0.491
+2025-12-04,55.12083333333334,0.0,9.795833333333333,Good/Moderate,Good/Moderate,Unhealthy+,0.498
+2026-02-20,54.9625,0.0,7.958333333333333,Unhealthy for Sensitive Groups,Unhealthy for Sensitive Groups,Unhealthy+,0.491
 2025-11-24,30.849999999999998,0.0,6.8374999999999995,Good/Moderate,Good/Moderate,Unhealthy for Sensitive Groups,0.476
 2025-11-25,31.508333333333336,0.0,5.458333333333333,Good/Moderate,Good/Moderate,Unhealthy for Sensitive Groups,0.465
 2025-12-05,26.34166666666667,0.0,9.9,Unhealthy for Sensitive Groups,Unhealthy for Sensitive Groups,Good/Moderate,0.435

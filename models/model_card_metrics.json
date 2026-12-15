@@ -1,0 +1,82 @@
+{
+  "model_version": "clearsky-v1.0",
+  "model_name": "Random Forest",
+  "class_names": [
+    "Good/Moderate",
+    "Unhealthy for Sensitive Groups",
+    "Unhealthy+"
+  ],
+  "feature_cols": [
+    "pm2_5_mean",
+    "pm10_mean",
+    "nitrogen_dioxide_mean",
+    "sulphur_dioxide_mean",
+    "carbon_monoxide_mean",
+    "ozone_mean",
+    "pm25_lag_1d",
+    "pm25_lag_3d",
+    "pm25_lag_7d",
+    "tmr_temperature_2m_mean",
+    "tmr_relative_humidity_2m_mean",
+    "tmr_rain_sum",
+    "tmr_wind_speed_10m_mean",
+    "tmr_wind_sin",
+    "tmr_wind_cos",
+    "tmr_month",
+    "tmr_day_of_week",
+    "tmr_is_bd_weekend"
+  ],
+  "epa_breakpoints": "US EPA 2024 PM2.5 (<=35.4, <=55.4, >55.4 ug/m3; Very Unhealthy/Hazardous merged into Unhealthy+)",
+  "merged_top_class": true,
+  "train_period": "2022-09-08 to 2025-08-31",
+  "test_period": "2025-09-01 to 2026-08-30",
+  "fresh_period": "2026-09-08 to 2026-12-09",
+  "benchmark_table": [
+    {
+      "model": "Random Forest",
+      "macro_f1": 0.7614,
+      "macro_recall": 0.762,
+      "accuracy": 0.8681
+    },
+    {
+      "model": "XGBoost",
+      "macro_f1": 0.7463,
+      "macro_recall": 0.7481,
+      "accuracy": 0.8599
+    },
+    {
+      "model": "Persistence Baseline",
+      "macro_f1": 0.7459,
+      "macro_recall": 0.7459,
+      "accuracy": 0.8571
+    },
+    {
+      "model": "Logistic Regression",
+      "macro_f1": 0.722,
+      "macro_recall": 0.7309,
+      "accuracy": 0.8434
+    },
+    {
+      "model": "Majority Baseline",
+      "macro_f1": 0.2765,
+      "macro_recall": 0.3333,
+      "accuracy": 0.7088
+    }
+  ],
+  "test_vs_fresh": [
+    {
+      "split": "Test Set (2025-09-01 to 2026-08-30)",
+      "samples": 364,
+      "macro_f1": 0.7614,
+      "macro_recall": 0.762,
+      "accuracy": 0.8681
+    },
+    {
+      "split": "Fresh-Data Test (2026-09-08 to 2026-12-09)",
+      "samples": 93,
+      "macro_f1": 0.6468,
+      "macro_recall": 0.6234,
+      "accuracy": 0.7419
+    }
+  ]
+}
