@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClearSky — Model Showcase</title>
+    <style>
+        :root {
+            --bg: #f6f8fb;
+            --card: #ffffff;
+            --border: #dfe5ef;
+            --text: #1b2430;
+            --muted: #5c6b7e;
+            --accent: #1d63dc;
+            --accent-hover: #164fb3;
+            --ok-bg: #e7f6ec;
+            --ok-text: #136534;
+            --warn-bg: #fff5e5;
+            --warn-text: #995500;
+            --err-bg: #fdecec;
+            --err-text: #9f1c1c;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.5;
+        }
+
+        .container {
+            max-width: 980px;
+            margin: 0 auto;
+            padding: 28px 20px 48px;
+        }
+
+        header {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            margin-bottom: 24px;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 1.65rem;
+        }
+
+        .subtitle {
+            margin: 4px 0 0;
+            color: var(--muted);
+            font-size: 0.95rem;
+        }
+
+        .badges {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 6px 12px;
+            border-radius: 999px;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        .badge-ok {
+            background: var(--ok-bg);
+            color: var(--ok-text);
+        }
+
+        .badge-err {
+            background: var(--err-bg);
+            color: var(--err-text);
+        }
+
+        .card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        .card h2 {
+            margin: 0 0 14px;
+            font-size: 1.1rem;
+        }
+
+        .meta-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 12px;
+        }
+
+        .meta-item {
+            background: var(--bg);
+            border-radius: 8px;
+            padding: 10px 12px;
+        }
+
+        .meta-label {
+            font-size: 0.78rem;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            color: var(--muted);
+        }
+
+        .meta-value {
+            font-size: 0.96rem;
+            font-weight: 600;
+            margin-top: 2px;
+            word-break: break-word;
+        }
+
+        .note {
+            margin: 14px 0 0;
+            font-size: 0.88rem;
+            color: var(--muted);
+        }
+
+        .result-box {
+            border-radius: 8px;
+            padding: 16px;
+            margin-bottom: 18px;
+            border: 1px solid var(--border);
+            background: #f9fbff;
+        }
+
+        .result-box.class-0 {
+            background: var(--ok-bg);
+            border-color: #bfe4cb;
+        }
+
+        .result-box.class-1 {
+            background: var(--warn-bg);
+            border-color: #f3d5a5;
+        }
+
+        .result-box.class-2 {
+            background: var(--err-bg);
+            border-color: #f2bcbc;
+        }
+
+        .result-title {
+            font-size: 0.85rem;
+            color: var(--muted);
+            margin-bottom: 4px;
+        }
+
+        .result-class {
+            font-size: 1.35rem;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .prob-row {
+            display: grid;
+            grid-template-columns: 220px 1fr 64px;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 6px;
+            font-size: 0.9rem;
+        }
+
+        .bar-track {
+            height: 10px;
+            background: rgba(0, 0, 0, 0.08);
+            border-radius: 999px;
+            overflow: hidden;
+        }
+
+        .bar-fill {
+            height: 100%;
+            background: var(--accent);
+            border-radius: 999px;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 12px;
+        }
+
+        .field label {
+            display: block;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 2px;
+        }
+
+        .field code {
+            display: block;
+            font-size: 0.74rem;
+            color: var(--muted);
+            margin-bottom: 4px;
+        }
+
+        .field input {
+            width: 100%;
+            padding: 7px 9px;
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            font-size: 0.9rem;
+        }
+
+        .actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 16px;
+        }
+
+        button {
+            cursor: pointer;
+            border: none;
+            border-radius: 6px;
+            padding: 9px 16px;
+            font-size: 0.92rem;
+            font-weight: 600;
+        }
+
+        .btn-primary {
+            background: var(--accent);
+            color: #fff;
+        }
+
+        .btn-primary:hover {
+            background: var(--accent-hover);
+        }
+
+        .btn-secondary {
+            background: #e9eef6;
+            color: var(--text);
+        }
+
+        .btn-secondary:hover {
+            background: #dce4f0;
+        }
+
+        .alert-error {
+            background: var(--err-bg);
+            color: var(--err-text);
+            padding: 12px 14px;
+            border-radius: 8px;
+            margin-bottom: 16px;
+            font-weight: 500;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.9rem;
+        }
+
+        th, td {
+            text-align: left;
+            padding: 8px 10px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        th {
+            color: var(--muted);
+            font-weight: 600;
+            font-size: 0.82rem;
+            text-transform: uppercase;
+        }
+
+        .tables-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+        }
+
+        footer {
+            text-align: center;
+            font-size: 0.85rem;
+            color: var(--muted);
+            margin-top: 12px;
+        }
+
+        footer a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        @media (max-width: 600px) {
+            .prob-row {
+                grid-template-columns: 1fr 56px;
+            }
+            .bar-track {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <header>
+        <div>
+            <h1>ClearSky Model Showcase</h1>
+            <p class="subtitle">Basic Django status &amp; live inference check for <code>clearsky_model.joblib</code></p>
+        </div>
+        <div class="badges">
+            <span class="badge badge-ok">Django Running</span>
+            {% if model_loaded %}
+                <span class="badge badge-ok">Joblib Model Loaded</span>
+            {% else %}
+                <span class="badge badge-err">Model Load Failed</span>
+            {% endif %}
+        </div>
+    </header>
+
+    {% if load_error %}
+        <div class="alert-error">
+            Could not load model artifact: {{ load_error }}
+        </div>
+    {% else %}
+        <section class="card">
+            <h2>Loaded Model Artifact</h2>
+            <div class="meta-grid">
+                <div class="meta-item">
+                    <div class="meta-label">Artifact File</div>
+                    <div class="meta-value">{{ summary.file_name }} ({{ summary.file_size_mb }} MB)</div>
+                </div>
+                <div class="meta-item">
+                    <div class="meta-label">Model &amp; Version</div>
+                    <div class="meta-value">{{ summary.model_name }} · {{ summary.model_version }}</div>
+                </div>
+                <div class="meta-item">
+                    <div class="meta-label">Estimator / Pipeline</div>
+                    <div class="meta-value">{{ summary.estimator_type }} ({{ summary.pipeline_steps|join:" → " }})</div>
+                </div>
+                <div class="meta-item">
+                    <div class="meta-label">Features / Classes</div>
+                    <div class="meta-value">{{ summary.feature_count }} features · {{ summary.class_names|length }} classes</div>
+                </div>
+                <div class="meta-item">
+                    <div class="meta-label">Train Period</div>
+                    <div class="meta-value">{{ summary.train_period }}</div>
+                </div>
+                <div class="meta-item">
+                    <div class="meta-label">Test Period</div>
+                    <div class="meta-value">{{ summary.test_period }}</div>
+                </div>
+            </div>
+            <p class="note">
+                <strong>Classes:</strong> {{ summary.class_names|join:", " }}<br>
+                <strong>Target Definition:</strong> {{ summary.epa_breakpoints }}
+            </p>
+        </section>
+
+        <section class="card">
+            <h2>Run Live Prediction</h2>
+
+            {% if form_error %}
+                <div class="alert-error">{{ form_error }}</div>
+            {% endif %}
+
+            {% if prediction %}
+                <div class="result-box class-{{ prediction.predicted_index }}">
+                    <div class="result-title">
+                        {% if is_custom_prediction %}
+                            Prediction for submitted inputs
+                        {% else %}
+                            Default smoke-test prediction (using model's saved median feature values)
+                        {% endif %}
+                    </div>
+                    <div class="result-class">
+                        Next-Day AQI Risk: {{ prediction.predicted_label }}
+                    </div>
+                    {% for item in prediction.probabilities %}
+                        <div class="prob-row">
+                            <span>{{ item.label }}</span>
+                            <div class="bar-track">
+                                <div class="bar-fill" style="width: {{ item.probability }}%;"></div>
+                            </div>
+                            <span><strong>{{ item.probability }}%</strong></span>
+                        </div>
+                    {% endfor %}
+                </div>
+            {% endif %}
+
+            <form method="post" id="predict-form">
+                {% csrf_token %}
+                <div class="form-grid">
+                    {% for field in fields %}
+                        <div class="field">
+                            <label for="id_{{ field.name }}">{{ field.label }}</label>
+                            <code>{{ field.name }}</code>
+                            <input
+                                type="number"
+                                step="any"
+                                id="id_{{ field.name }}"
+                                name="{{ field.name }}"
+                                value="{{ field.value }}"
+                                data-median="{{ field.median }}"
+                                required
+                            >
+                        </div>
+                    {% endfor %}
+                </div>
+                <div class="actions">
+                    <button type="submit" class="btn-primary">Run Prediction</button>
+                    <button type="button" class="btn-secondary" id="btn-high-risk">Fill High-PM2.5 Sample</button>
+                    <button type="button" class="btn-secondary" id="btn-reset">Reset to Medians</button>
+                </div>
+            </form>
+        </section>
+
+        <div class="tables-grid">
+            {% if summary.test_vs_fresh %}
+                <section class="card">
+                    <h2>Saved Evaluation Metrics (from joblib)</h2>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Split</th>
+                                <th>Samples</th>
+                                <th>Macro F1</th>
+                                <th>Macro Recall</th>
+                                <th>Accuracy</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for row in summary.test_vs_fresh %}
+                                <tr>
+                                    <td>{{ row.split }}</td>
+                                    <td>{{ row.samples }}</td>
+                                    <td>{{ row.macro_f1 }}</td>
+                                    <td>{{ row.macro_recall }}</td>
+                                    <td>{{ row.accuracy }}</td>
+                                </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </section>
+            {% endif %}
+
+            {% if summary.benchmark_table %}
+                <section class="card">
+                    <h2>Model Benchmark Table (from joblib)</h2>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Model</th>
+                                <th>Macro F1</th>
+                                <th>Macro Recall</th>
+                                <th>Accuracy</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for row in summary.benchmark_table %}
+                                <tr>
+                                    <td>{{ row.model }}</td>
+                                    <td>{{ row.macro_f1 }}</td>
+                                    <td>{{ row.macro_recall }}</td>
+                                    <td>{{ row.accuracy }}</td>
+                                </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </section>
+            {% endif %}
+        </div>
+    {% endif %}
+
+    <footer>
+        Health check JSON endpoint: <a href="{% url 'predictor:health' %}">/health/</a>
+    </footer>
+</div>
+
+<script>
+    const highRiskPreset = {
+        pm2_5_mean: 78.5,
+        pm10_mean: 112.0,
+        nitrogen_dioxide_mean: 18.0,
+        sulphur_dioxide_mean: 9.5,
+        carbon_monoxide_mean: 820.0,
+        ozone_mean: 95.0,
+        pm25_lag_1d: 72.0,
+        pm25_lag_3d: 66.5,
+        pm25_lag_7d: 61.0,
+        tmr_temperature_2m_mean: 20.5,
+        tmr_relative_humidity_2m_mean: 62.0,
+        tmr_rain_sum: 0.0,
+        tmr_wind_speed_10m_mean: 5.5,
+        tmr_wind_sin: 0.25,
+        tmr_wind_cos: 0.85,
+        tmr_month: 12,
+        tmr_day_of_week: 2,
+        tmr_is_bd_weekend: 0
+    };
+
+    const btnReset = document.getElementById('btn-reset');
+    if (btnReset) {
+        btnReset.addEventListener('click', () => {
+            document.querySelectorAll('#predict-form input[data-median]').forEach((input) => {
+                input.value = input.dataset.median;
+            });
+        });
+    }
+
+    const btnHighRisk = document.getElementById('btn-high-risk');
+    if (btnHighRisk) {
+        btnHighRisk.addEventListener('click', () => {
+            Object.entries(highRiskPreset).forEach(([key, val]) => {
+                const input = document.getElementById('id_' + key);
+                if (input) input.value = val;
+            });
+        });
+    }
+</script>
+</body>
+</html>
